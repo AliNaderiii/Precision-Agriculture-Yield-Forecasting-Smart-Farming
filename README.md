@@ -1,3 +1,5 @@
+https://alinaderiii.github.io/Precision-Agriculture-Yield-Forecasting-Smart-Farming/
+
 # Precision-Agriculture-Yield-Forecasting-Smart-Farming
 Smart Farming Crop Yield Analysis &amp; Predictive Modeling using environmental, agronomic &amp; IoT data.   Explored key drivers (NDVI, Irrigation, Fertilizer), built regression models (XGBoost best) and disease classification. Full EDA, preprocessing, and future-ready pipeline for precision agriculture.  Higher National Diploma in Data Science Project.
 
