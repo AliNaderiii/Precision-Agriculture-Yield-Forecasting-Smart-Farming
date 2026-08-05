@@ -1,9 +1,11 @@
 # Smart Farming Crop Yield Analysis
 **A precision-agriculture case study that ends in a negative result, and reports it.**
+
 [![Live case study](https://img.shields.io/badge/Live_case_study-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alinaderiii.github.io/Precision-Agriculture-Yield-Forecasting-Smart-Farming/)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
+
 ### [Open the interactive case study](https://alinaderiii.github.io/Precision-Agriculture-Yield-Forecasting-Smart-Farming/)
 ***
 ## Summary
