@@ -120,10 +120,10 @@ jupyter notebook</code></pre>
 ## Attribution and scope
 <p>Dataset: <a href="https://www.kaggle.com/datasets/atharvasoundankar/smart-farming-sensor-data-for-yield-prediction">Smart Farming Sensor Data for Yield Prediction</a> by Atharva Soundankar, licensed Apache 2.0.</p>
 <p>Completed as a Higher National Diploma in Data Science project. The preprocessing pipeline, the statistical signal audit, the overfitting analysis, the classification audit and the deployment design are my own work.</p>
-\*\*\*
+***
 ## Author
 <p><b>Ali Naderi</b> &mdash; AI Research Engineer and Data Scientist, Dublin, Ireland</p>
 <p><a href="https://alinaderiii.github.io/">Portfolio</a> | <a href="https://www.linkedin.com/in/alinaderi-data-scientist">LinkedIn</a> | <a href="https://github.com/AliNaderiii">GitHub</a> | <a href="https://www.kaggle.com/alinaderi1">Kaggle</a> | <a href="mailto:alinaderi119@gmail.com">alinaderi119@gmail.com</a></p>
-\*\*\*
+***
 ## License
 <p>Released under the <a href="LICENSE">MIT License</a>.</p>
